@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Data and models artifacts
+data/raw/*.csv
+models/*.joblib
+models/*.json
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
